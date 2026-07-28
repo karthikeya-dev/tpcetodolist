@@ -1,0 +1,23 @@
+[
+  {
+    "id": "76cb5a9a1f73",
+    "user_id": "6b5a3fd3b2a1",
+    "title": "workshop",
+    "description": "ai agents and automations",
+    "category": "Education",
+    "priority": "High",
+    "status": "Pending",
+    "created_at": "2026-07-28T12:01:15.851145",
+    "start_date": "2026-07-28",
+    "due_date": "2026-07-29",
+    "reminder": true,
+    "completed": false,
+    "deleted": false,
+    "tags": [
+      "Feature",
+      "Research"
+    ],
+    "estimated_time": "2hrs",
+    "notes": "jdkdw/k"
+  }
+]
